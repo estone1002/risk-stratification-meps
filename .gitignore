@@ -1,3 +1,27 @@
+
+# renv: commit renv.lock, ignore the installed library
+renv/library/
+renv/staging/
+
+# Data: commit download scripts and the hand-built policy file, not survey files
+data/raw/
+data/processed/
+*.xpt
+*.XPT
+*.sas7bdat
+*.zip
+
+# Intermediate outputs (commit final figures, not caches)
+output/cache/
+
+# Secrets (for example, a Census API key for ACS)
+.Renviron
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
 # History files
 .Rhistory
 .Rapp.history
